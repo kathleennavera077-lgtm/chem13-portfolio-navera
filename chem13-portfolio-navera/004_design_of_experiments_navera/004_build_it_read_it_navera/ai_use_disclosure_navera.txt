@@ -1,0 +1,24 @@
+Kathleen Nicole A. Navera
+BSChE 2B
+CHEM 13 - Organic Chemistry (Lecture)
+ASYNCHRONOUS ACTIVITY NO. 4
+
+AI Use Disclosure
+
+AI was used only as learning support for checking and organizing data and
+for the layout and formatting of the portfolio. I performed the analysis in
+DOE Workbench myself, and all final numbers, conclusions, and chemical
+explanations were written and verified by me.
+
+AI tool used: Claude (Anthropic), DOE Workbench (Version 1.1)
+
+Primary uses:
+- DOE Workbench: building the four 2^k designs (seed 1), entering the data,
+  and generating the effects, ANOVA, diagnostics, graphs, project files,
+  and reports for Cases 1 to 4.
+- Claude: checking and organizing my data and results, and arranging the
+  case sheets and cover page of the portfolio.
+
+Citation: Barajas, J. R. B. (2026). DOE Workbench (Version 1.1) [Offline HTML
+application]. Course software for CHEM 13 - Organic Chemistry (Lecture),
+Bicol University.
